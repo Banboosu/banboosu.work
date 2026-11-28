@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>你来得真早！</title>
+  <style>
+    :root {
+      --px: 4px;
+    }
+
+    @media (min-width: 1440px) {
+      :root {
+        --px: 5px;
+      }
+    }
+
+    @media (max-width: 720px) {
+      :root {
+        --px: 3px;
+      }
+    }
+
+    @media (max-width: 520px) {
+      :root {
+        --px: 2px;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      height: 100%;
+      background-color: #000000;
+    }
+
+    body {
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+
+    .stage {
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      gap: calc(120 * var(--px));
+    }
+
+    .sprite {
+      display: block;
+      image-rendering: -moz-crisp-edges;
+      image-rendering: -webkit-crisp-edges;
+      image-rendering: pixelated;
+      image-rendering: crisp-edges;
+    }
+
+    .cone {
+      width: calc(20 * var(--px));
+      height: calc(26 * var(--px));
+      margin-bottom: calc(3 * var(--px));
+    }
+
+    .sign {
+      width: calc(16 * var(--px));
+      height: calc(54 * var(--px));
+    }
+  </style>
+</head>
+<body>
+  <main class="stage" aria-label="ヤツメ穴">
+    <img
+      class="sprite cone"
+      src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAaCAYAAAC3g3x9AAAA5UlEQVR42r3UzQkCMRAF4FwFTwoiHhYEwatFWIAFCBbibYvQNqzBUqzBe+QtPBmy+Zl1BgPDQth8OzPJJgTleKy38b4/xOAxzrNlfPeX+Ox2Piig1+k4xHW+soOAgN4WG18QfTSDgBjIEIGeuoKmLFkuSzaB3N0c+FPZPCouYJqdGUyz+wuoRnPlmkBgvAzMIBYC04JNlKC25CpIJIdNBrmghNXA0cWbLmodGQnKNUO2eIm7miKEcxjmJIbnF2QQLu2yzBbBJEb9lGjpA7INssTq5mCyhCOYGVD1OWzhkw51C9f8ch+rx/0srAlqdwAAAABJRU5ErkJggg=="
+      width="20"
+      height="26"
+      alt="路障"
+      draggable="false"
+    >
+    <img
+      class="sprite sign"
+      src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAA2CAYAAADOBhlKAAAA6ElEQVR42u2WPQrCQBCFtxRbO8sUKSxEUotYS0pzh9zKS3i/lSeMrEOS+RNiIANDIMn79u3u25CUhHo+jhldbzc5WYuE/b16Q1zi8gqQWVxOQeWCj2xywV8kAIeobJdi0cXYnDlg0MWQWAP4uNAAKAcmF+UicjieUatc8PtqF5L4azemBKJYSqFKLAHUB2pqLdSnkbbIJSYXlAOzmH/KXGLUYbfP6OSt86nJTVX7AV3bxgFwEQK41wDWQ4Db5ZrRbsBP5h8GzJ+BMGDhGQBg3gwsOETrFq4Z+I8MhOaP0UMAiEP/A94fihfgsgUnpuEqoAAAAABJRU5ErkJggg=="
+      width="16"
+      height="54"
+      alt="警示牌"
+      draggable="false"
+    >
+  </main>
+</body>
+</html>
